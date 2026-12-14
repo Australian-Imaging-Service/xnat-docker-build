@@ -1,4 +1,4 @@
-ARG XNAT_VERSION=1.9.3.9
+ARG XNAT_VERSION=1.9.3.10
 ARG XNAT_ROOT=/data/xnat
 ARG XNAT_HOME=/data/xnat/home
 # default plugins for AIS
